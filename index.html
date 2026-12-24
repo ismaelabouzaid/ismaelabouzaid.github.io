@@ -1,0 +1,500 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ismael Abouzaid, Mechatronics Engineering student</title>
+<meta name="description" content="Mechatronics Engineering student at Benha University, Egypt. Leadership, awards, education, skills and robotics projects.">
+<link rel="canonical" href="https://ismaelabouzaid.github.io/">
+<link rel="icon" href="img/icon.png">
+<link rel="apple-touch-icon" href="img/icon.png">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://ismaelabouzaid.github.io/">
+<meta property="og:title" content="Ismael Abouzaid, Mechatronics Engineering student">
+<meta property="og:description" content="Mechatronics Engineering student at Benha University, Egypt. Leadership, awards, education, skills and robotics projects.">
+<meta property="og:image" content="https://ismaelabouzaid.github.io/img/preview.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Serif:wght@500;600&display=swap">
+<style>
+/* Home: the slate wall and black suit of the portrait. Project pages: the faience, carnelian and gold of ANUBIS. */
+:root{color-scheme:light dark;--suit:#1f1d24;--panel:light-dark(#b7bec9,#343a46);--bar:light-dark(#cfd4dc,#292e38);
+--paper:light-dark(#fff,#151419);--ink:light-dark(#1f1d24,#efeef3);--mute:light-dark(#565462,#b5b3c2);--line:light-dark(#cdcdd8,#3a3845);--accent:light-dark(#2f4f86,#a9c0ee)}
+.proj{--wall:light-dark(#83cbc0,#28706a);--floor:light-dark(#55b1a5,#1c5751);--disc:light-dark(#e4572e,#efdcae);--tint:light-dark(#dff0ec,#12322e);--deep:light-dark(#0f302c,#061513);
+--paper:light-dark(#fff,#0b1f1d);--ink:light-dark(#0a2320,#e9f5f2);--mute:light-dark(#3f5d58,#a3c0ba);--line:light-dark(#b4cfc9,#2d4e49);--accent:light-dark(#b8360f,#ff9b74);background:var(--paper);color:var(--ink)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}[hidden],.away #home{display:none!important}html{scroll-padding-top:12px}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.6 "IBM Plex Sans","Segoe UI",sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"IBM Plex Serif",Georgia,serif;font-weight:600;line-height:1.1;margin:0;text-wrap:balance}h1:focus{outline:0}
+p,ul,ol,dl,dd,figure{margin:0;padding:0}ul,ol{list-style:none}img,video,svg{display:block;max-width:100%}
+a{color:inherit;text-decoration-thickness:1px;text-underline-offset:.22em}a:hover{text-decoration-thickness:2px}:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.nb{white-space:nowrap}.pad{padding-inline:max(5vw,16px)}.in{max-width:1160px;margin-inline:auto}.scroll{overflow-x:auto;scrollbar-width:none}.scroll a{flex:none}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+<script>if(/^#(anubis|navigation|forklift|amm|sorter|motor|pendulum)$/.test(location.hash))document.documentElement.className='away'</script>
+</head>
+<body>
+
+<div id="home">
+<style>
+.bar{background:var(--bar)}.bar .in{display:flex;gap:clamp(18px,2.3vw,30px);padding-block:12px;font-size:16px;font-weight:500}.bar a{text-decoration:none;padding-block:8px}.bar a:hover{text-decoration:underline}
+.front{position:relative;display:grid;grid-template-columns:minmax(max(5vw,16px),1fr) minmax(0,480px) minmax(0,680px) minmax(0,1fr);min-height:clamp(430px,45vw,590px);background:var(--panel)}
+.front::before,.pic::before{content:"";position:absolute;z-index:2;inset:0 0 auto;height:9px;background:linear-gradient(#3d434d 0 3px,#697383 3px)}
+.who{grid-column:2;align-self:center;padding:clamp(34px,4vw,54px) 26px clamp(28px,3.4vw,46px) 0}
+.who h1{font-size:clamp(46px,6.5vw,84px);line-height:1;letter-spacing:-.015em}
+.who .role{font-size:clamp(18px,1.65vw,21px);line-height:1.4;font-weight:500;margin-top:clamp(16px,1.8vw,24px);max-width:24em}
+.who .say{margin-top:12px;max-width:40ch}.links{display:flex;flex-wrap:wrap;gap:4px 26px;margin-top:20px;font-weight:500}.links a{display:inline-block;padding-block:6px}
+.pic{grid-column:3/-1;container-type:size;position:relative;overflow:hidden;background:url(img/wall.png) 0 0/100% 100%}
+.pic::before{inset:0 auto 0 0;width:9px;height:auto;background:linear-gradient(90deg,#434955 0 3px,#66707f 3px)}
+.pic img{position:absolute;left:min(0px,50cqw - 56.7cqh);top:0;height:100%;width:auto;max-width:none;-webkit-mask-image:linear-gradient(90deg,#000 90%,transparent);mask-image:linear-gradient(90deg,#000 90%,transparent)}
+@media(max-width:620px){.front{display:block;min-height:0}.who{padding:34px 16px 28px}.who h1{font-size:clamp(46px,14vw,62px)}
+.pic{height:min(94vw,440px)}.pic::before{inset:0 0 auto;width:auto;height:9px;background:linear-gradient(#3d434d 0 3px,#697383 3px)}
+.pic img{left:50%;transform:translateX(-43.700%);-webkit-mask-image:linear-gradient(90deg,transparent,#000 9%,#000 90%,transparent);mask-image:linear-gradient(90deg,transparent,#000 9%,#000 90%,transparent)}}
+</style>
+<header>
+<nav class="bar pad" aria-label="Sections"><div class="in scroll"><a href="#about">About</a><a href="#leadership">Leadership</a><a href="#awards">Awards</a><a href="#education">Education</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#contact">Contact</a></div></nav>
+<div class="front">
+<div class="who">
+<h1>Ismael<br>Abouzaid</h1>
+<p class="role">Mechatronics Engineering student, <span class="nb">Benha University</span></p>
+<p class="say">I design, build and program robotic systems, and I lead student teams that do the same.</p>
+<ul class="links"><li><a href="mailto:ismaelabouzaid66@gmail.com">ismaelabouzaid66@gmail.com</a></li><li><a href="https://www.linkedin.com/in/ismael-abouzaid-658924261">LinkedIn</a></li></ul>
+</div>
+<div class="pic"><img src="img/ismael.webp" width="1531" height="1180" alt="Ismael Abouzaid in a black suit and tie, smiling, in front of a slate-grey wall" fetchpriority="high"></div>
+</div>
+</header>
+
+<style>
+.facts{background:var(--suit);color:#f3f2f7}.facts dl{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px clamp(20px,3vw,40px);padding-block:26px 30px}
+.facts dt{color:#b9b7c8;font-size:15px}.facts dd{margin-top:4px;line-height:1.4;font-weight:500}
+@media(max-width:860px){.facts dl{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<section class="facts pad" aria-label="At a glance"><dl class="in">
+<div><dt>Studying</dt><dd>B.Eng. in Mechatronics Engineering, graduating in 2027</dd></div>
+<div><dt>Building</dt><dd>FORGE, a student activity I <span class="nb">co-founded</span></dd></div>
+<div><dt>Led</dt><dd>IEEE RAS chapter at Benha University, as chairman</dd></div>
+<div><dt>Award</dt><dd>Best IEEE RAS Student Branch Chapter, 2026</dd></div>
+</dl></section>
+
+<main class="pad"><div class="in">
+<style>
+.sec{display:grid;grid-template-columns:minmax(0,250px) minmax(0,1fr);gap:20px clamp(24px,5vw,64px);padding-block:clamp(38px,4.6vw,62px);border-top:1px solid var(--line)}.sec:first-of-type{border-top:0}
+.sec h2{font-size:clamp(25px,2.5vw,30px)}.sec h3{font:600 18px/1.35 "IBM Plex Sans","Segoe UI",sans-serif}
+.about p{max-width:66ch}.about p+p{margin-top:16px}.about p:first-child{font-size:20px;line-height:1.5}
+@media(max-width:860px){.sec{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="sec" id="about"><h2>About</h2><div class="about">
+<p>I am a mechatronics engineering student in Benha, Egypt. I started with embedded systems in the Benha Racing Team, went on to industrial control, and then to robotics with ROS 2. My graduation project, a wheeled-legged inspection robot named ANUBIS, brings the three together.</p>
+<p>Alongside my studies I lead student activities. I chaired the IEEE Robotics and Automation Society chapter at my university, I have organized events such as Research X, Let's Embark and Turbo Cup, and I co-founded FORGE to help students learn from each other.</p>
+<p>I am open to internships, engineering roles and scholarships for a master's degree.</p>
+</div></section>
+
+<style>
+.list>li+li{margin-top:28px}.list>li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 28px;align-items:baseline}
+.when{color:var(--mute);font-size:16px;white-space:nowrap}.org{grid-column:1/-1;color:var(--mute)}.txt{grid-column:1/-1;max-width:66ch;margin-top:6px}.pts{grid-column:1/-1;max-width:66ch;margin-top:8px;display:grid;gap:6px}.pts li{position:relative;padding-left:20px}.pts li::before{content:"";position:absolute;left:2px;top:.76em;width:8px;height:2px;background:var(--accent)}
+@media(max-width:640px){.list>li{grid-template-columns:minmax(0,1fr)}.when{white-space:normal}}
+</style>
+<section class="sec" id="leadership"><h2>Leadership and volunteering</h2><ol class="list">
+<li><h3>Co-founder, FORGE</h3><span class="when">Sep 2026 to present</span><p class="org">Faculty of Engineering, Benha University</p><p class="txt">A student activity in which students experienced in their tracks pass their expertise on to other engineering students.</p></li>
+<li><h3>Chairman, IEEE Robotics and Automation Society (RAS) Chapter</h3><span class="when">Oct 2025 to Oct 2026</span><p class="org">IEEE Student Branch, Benha University</p><ul class="pts">
+<li>Led the chapter to the Best IEEE RAS Student Branch Chapter Award.</li>
+<li>Oversaw three technical committees: Mechanical Design, Embedded Systems, and Robotics and Arduino.</li>
+<li>Taught sessions on mechanical design and SolidWorks.</li>
+<li>Launched Research X, the chapter's first event to bring students closer to scientific research.</li>
+<li>Served as ambassador for IEEE Region 8 Entrepreneurship Week.</li></ul></li>
+<li><h3>Member, Embedded Systems Committee</h3><span class="when">Sep 2024 to 2025</span><p class="org">IEEE Student Branch, Benha University</p><p class="txt">Worked with the committee on embedded systems projects and helped run its workshops.</p></li>
+<li><h3>Member, Embedded Systems Committee</h3><span class="when">Nov 2023 to 2025</span><p class="org">Benha Racing Team</p><p class="txt">Developed embedded software for a race car: real-time data acquisition, control, and sensor interfaces that monitor the vehicle.</p></li>
+</ol></section>
+
+<section class="sec" id="awards"><h2>Awards and conferences</h2><ol class="list">
+<li><h3>Best IEEE RAS Student Branch Chapter Award</h3><span class="when">2026</span><p class="org">Benha University chapter, during my term as chairman</p></li>
+<li><h3>First place, C programming competition</h3><p class="org">IEEE Student Branch, Benha University</p></li>
+<li><h3>Participant, IEEE MELECON 2026</h3><span class="when">Feb 2026</span><p class="org">IEEE Mediterranean Electrotechnical Conference, Cairo</p></li>
+</ol></section>
+
+<section class="sec" id="education"><h2>Education and training</h2><ol class="list">
+<li><h3>B.Eng. in Mechatronics Engineering</h3><span class="when">Expected 2027</span><p class="org">Faculty of Engineering, Benha University</p><p class="txt">Coursework in mechanics, electronics, control systems, robotics, automation, heat transfer and hydraulics.</p></li>
+<li><h3>ROS and Robotics Diploma</h3><span class="when">Jul to Nov 2026</span><p class="org">Edges Academy</p><p class="txt">ROS 2 projects in motion control, obstacle avoidance, mapping and navigation.</p></li>
+<li><h3>Basic Control Diploma</h3><span class="when">Aug to Sep 2025</span><p class="org">HA Consulting Group, Shebin El-Kom</p><p class="txt">Control panels and fault-finding, PLC programming, digital sensors and motor drives.</p></li>
+<li><h3>AVR Embedded Systems Diploma</h3><span class="when">Jan to Dec 2024</span><p class="org">IMT School, Dokki</p><p class="txt">Microcontroller programming, system design and embedded C.</p></li>
+</ol></section>
+
+<style>
+.rows>div{display:grid;grid-template-columns:minmax(0,210px) minmax(0,1fr);gap:2px 28px;padding-block:12px;border-top:1px solid var(--line)}.rows>div:first-child{border-top:0;padding-top:2px}.rows dt{font-weight:600}
+@media(max-width:640px){.rows>div{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="sec" id="skills"><h2>Skills</h2><dl class="rows">
+<div><dt>Mechanical design</dt><dd>SolidWorks, AutoCAD, ANSYS (static structural), mechanism design, material selection, motor and gearbox sizing</dd></div>
+<div><dt>Automation and control</dt><dd>PLC programming, classic control, PID, system and state-space modeling, variable-frequency drives, servos and steppers, pneumatics</dd></div>
+<div><dt>Robotics</dt><dd>ROS 2, Gazebo, RViz, Nav2, SLAM, MoveIt 2, URDF, kinematics, sensor fusion</dd></div>
+<div><dt>Embedded systems</dt><dd>AVR and ARM microcontrollers, Arduino, ESP32, FreeRTOS, I2C, SPI, UART, CAN, PCB design in KiCad</dd></div>
+<div><dt>Software</dt><dd>C, C++, Python, MATLAB, Simulink, Simscape, Linux, TIA Portal, Factory IO, Automation Studio, Proteus</dd></div>
+<div><dt>Fabrication</dt><dd>3D printing, laser cutting, CNC</dd></div>
+<div><dt>Languages</dt><dd>Arabic (native), English (very good)</dd></div>
+</dl></section>
+
+<style>
+.work li{border-top:1px solid var(--line)}.work li:first-child{border-top:0}
+.work a{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,250px);gap:2px 28px;padding-block:13px;text-decoration:none}.work li:first-child a{padding-top:2px}
+.work b{font-weight:600;font-size:18px;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.22em}.work a:hover b{text-decoration-thickness:2px;color:var(--accent)}.work .when{white-space:normal;grid-row:1/3;grid-column:2}
+@media(max-width:640px){.work a{grid-template-columns:minmax(0,1fr)}.work .when{grid-row:auto;grid-column:1}}
+</style>
+<section class="sec" id="projects"><h2>Projects</h2><ul class="work">
+<li><a href="#anubis"><b>ANUBIS</b><span class="when">Graduation project, in progress</span><span>A wheeled-legged quadruped robot for industrial inspection.</span></a></li>
+<li><a href="#navigation"><b>Robot navigation in ROS 2</b><span class="when">ROS and Robotics Diploma</span><span>A simulated robot that maps a building and drives through it.</span></a></li>
+<li><a href="#forklift"><b>Autonomous forklift car</b><span class="when">IEEE team project</span><span>A car that steers itself between walls and lifts loads with a fork.</span></a></li>
+<li><a href="#amm"><b>Autonomous mobile manipulator</b><span class="when">Industrial Automation course</span><span>A mobile base that carries a robot arm between machines.</span></a></li>
+<li><a href="#sorter"><b>Pneumatic pick-and-place sorter</b><span class="when">SolidWorks and Automation Studio</span><span>A cell that sorts boxes by size onto separate conveyors.</span></a></li>
+<li><a href="#motor"><b>Motor speed control</b><span class="when">Digital Control course</span><span>A PID controller that holds a DC motor at a set speed.</span></a></li>
+<li><a href="#pendulum"><b>Inverted pendulum</b><span class="when">Automatic Control course</span><span>A cart that moves to keep a pole upright.</span></a></li>
+</ul></section>
+</div></main>
+</div>
+
+<style>
+.top{background:var(--suit);color:#f3f2f7;font-size:16px;font-weight:500}.top .in{display:flex;gap:clamp(16px,3vw,32px);padding-block:10px}.top a{text-decoration:none;padding-block:8px;white-space:nowrap}.top a:hover{text-decoration:underline}.top a:first-child{margin-right:auto;font-family:"IBM Plex Serif",Georgia,serif;font-weight:600;font-size:18px;line-height:26px}
+.band{padding:clamp(40px,5vw,76px) max(5vw,16px)}
+.proj{font-size:17px;line-height:1.55}.proj h1{font-size:clamp(33px,4.3vw,54px);line-height:1.06}.proj h2{font-size:clamp(24px,2.4vw,32px)}
+.proj figcaption,.note{font-size:15px;line-height:1.45;color:var(--mute);margin-top:10px;max-width:64ch}.meta{color:var(--mute);margin-top:12px}.lead{font-size:clamp(18px,1.55vw,20px);line-height:1.5}.proj p{max-width:66ch}
+.deep{background:var(--deep);color:#e9f5f2;--mute:#a3c0ba;--line:#33554f;--accent:#ff9b74}.tint{background:var(--tint)}
+.proj button{font:600 16px/1.2 "IBM Plex Sans","Segoe UI",sans-serif;color:var(--ink);background:none;border:1.5px solid currentColor;border-radius:4px;min-height:44px;padding:8px 16px;cursor:pointer}
+.proj button[aria-pressed=true]{background:var(--ink);color:var(--paper);border-color:var(--ink)}.deep button{color:#e9f5f2}.deep button[aria-pressed=true]{background:#e9f5f2;color:#0f302c;border-color:#e9f5f2}
+.proj button[aria-disabled=true]{opacity:.45;cursor:default}.row{display:flex;flex-wrap:wrap;gap:10px}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px clamp(28px,5vw,72px);align-items:start}.stack{display:grid;gap:18px}
+.spec{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:24px 36px;margin-top:clamp(28px,3.6vw,46px);border-top:1.5px solid var(--line);padding-top:22px}.spec dt{font:600 21px/1.2 "IBM Plex Serif",Georgia,serif}.spec dd{margin-top:7px;font-size:16px;line-height:1.45;color:var(--mute)}
+.scene{width:100%;height:auto;background:var(--tint);border-radius:4px}.state{font-size:16px;margin-top:12px;min-height:1.55em}
+@media(max-width:820px){.two{grid-template-columns:minmax(0,1fr)}}
+</style>
+<nav class="top pad" id="pbar" aria-label="Site" hidden><div class="in"><a href="#top">Ismael Abouzaid</a><a href="#projects">All projects</a><a href="#contact">Contact</a></div></nav>
+
+<article class="proj" id="page-anubis" hidden>
+<style>
+.hero{background:var(--wall);position:relative;overflow:hidden}
+.hero .in{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,8fr);gap:0 32px}
+.intro{grid-area:1/1;position:relative;z-index:3;padding-top:clamp(26px,4.4vw,64px)}
+.proj .intro h1{font-size:clamp(50px,7.4vw,96px);line-height:.96;letter-spacing:-.01em}.intro p{font-size:clamp(18px,1.7vw,21px);line-height:1.45;margin-top:18px;max-width:34ch}
+.stage{grid-area:1/2;position:relative;height:clamp(330px,46vw,570px)}
+.stage::before{content:"";position:absolute;inset:60% -100vw -500px;background:var(--floor);z-index:1}.stage canvas,.stage img{z-index:2}.stage img{pointer-events:none}
+.disc{position:absolute;left:50%;top:2%;height:80%;aspect-ratio:1;border-radius:50%;background:var(--disc);transform:translateX(-50%)}
+.stage canvas,.stage img{position:absolute;top:0;left:-7%;width:114%;max-width:none;height:107%;object-fit:contain;touch-action:pan-y;cursor:grab}
+.stage canvas{opacity:0;transition:opacity .4s}.stage.on canvas{opacity:1}.stage.on img{display:none}.stage canvas:active{cursor:grabbing}
+.mine{grid-area:1/1/3;align-self:end;position:relative;z-index:3;padding-bottom:40px;max-width:24em}.mine h2{font-size:clamp(23px,2.1vw,27px)}.mine p{font-size:18px;margin-top:10px}.mine .small{font-size:16px;line-height:1.45}
+.poses{grid-area:2/2;position:relative;z-index:2;display:grid;justify-items:center;gap:12px;padding-block:4px 34px;text-align:center}
+.poses p{font-size:16px;line-height:1.4;max-width:56ch;min-height:2.8em;text-wrap:balance}.poses .row{justify-content:center}.poses button{background:var(--floor)}.poses button[aria-pressed=true]{background:var(--ink);color:var(--floor)}
+@media(max-width:820px){.hero .in{display:block}.intro{padding-top:26px}.stage{height:clamp(300px,82vw,480px)}.poses{padding-block:2px 26px}.mine{padding-bottom:34px;max-width:none}}
+@media(max-width:480px){.poses .row{gap:7px}.poses button{padding:8px 10px;font-size:15px}}
+</style>
+<div class="hero pad"><div class="in">
+<div class="intro"><h1 tabindex="-1">ANUBIS</h1>
+<p>A wheeled-legged inspection robot. It rolls on flat factory floors and uses its legs on stairs and rough ground.</p></div>
+<div class="stage" id="stage"><div class="disc"></div>
+<img id="still" src="img/robot-squat.webp" loading="lazy" alt="ANUBIS prototype: a black four-legged robot with gold motor covers and a wheel on each foot">
+<canvas id="bot" tabindex="0" role="img" aria-label="Model of the ANUBIS prototype. Drag it, or use the left and right arrow keys, to turn it."></canvas></div>
+<div class="poses"><div class="row" id="poses" role="group" aria-label="Robot posture"></div><p id="say" aria-live="polite">The ANUBIS prototype, from its real CAD parts. Drag to turn it, or pick a posture.</p></div>
+<div class="mine"><h2>My part</h2><p>I modelled this prototype in SolidWorks and calculated what the motors of the full-size robot must deliver.</p><p class="small">Graduation project, in progress, with a team at Benha Faculty of Engineering.</p></div>
+</div></div>
+<div class="band"><div class="in"><h2>How the prototype is built</h2><dl class="spec">
+<div><dt>Legs</dt><dd>Each hip rolls outwards and swings forward, and each knee bends. Every joint has its own servo.</dd></div>
+<div><dt>Wheels</dt><dd>Every foot is a driven wheel, on a geared motor with an encoder.</dd></div>
+<div><dt>Body</dt><dd>One shell carries the electronics. It is designed in SolidWorks to be printed in PLA.</dd></div>
+<div><dt>Checks</dt><dd>Every posture was checked in the CAD assembly, so that no part runs into another.</dd></div>
+</dl></div></div>
+</article>
+
+<article class="proj" id="page-navigation" hidden>
+<style>
+.wide{margin-top:clamp(26px,3.4vw,44px)}.wide img{width:100%;height:auto}
+.trio{display:grid;grid-template-columns:minmax(0,356fr) minmax(0,375fr) minmax(0,520fr);gap:clamp(20px,3vw,40px);margin-top:clamp(32px,4vw,52px);align-items:start}
+.trio img,.trio video{width:100%;height:auto;background:#303030}.trio svg{width:100%;height:auto}.tools{margin-top:22px;color:var(--mute)}
+@media(max-width:820px){.trio{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.trio>:last-child{grid-column:1/-1}}
+</style>
+<div class="band deep"><div class="in">
+<div class="two">
+<div><h1 tabindex="-1">Robot navigation in ROS 2</h1><p class="meta">Final project of the ROS and Robotics Diploma, Edges Academy.</p></div>
+<p class="lead">A simulated robot maps a building with its laser scanner, finds itself on that map and drives through the rooms to any goal. A Qt dashboard shows the map, the path, live speed curves and the health of every topic, and sends a new goal from a click on the map.</p>
+</div>
+<figure class="wide"><img src="img/dashboard.jpg" width="1600" height="803" loading="lazy" alt="Navigation dashboard with a floor plan, the robot's path through several rooms, and live plots of speed and distance to goal"><figcaption>The dashboard at the end of a run. Orange is the path the robot drove and purple is its laser scan.</figcaption></figure>
+<dl class="spec">
+<div><dt>Map</dt><dd>slam_toolbox draws the floor plan while the robot drives through the rooms.</dd></div>
+<div><dt>Locate</dt><dd>AMCL matches the laser scan to the map to find where the robot is.</dd></div>
+<div><dt>Drive</dt><dd>Nav2 plans a path to the goal and steers the robot along it. It reached every goal in the test run.</dd></div>
+<div><dt>Replay</dt><dd>The path is recorded, then drawn again by a turtle in Turtlesim.</dd></div>
+</dl>
+<div class="trio">
+<figure><img src="img/slam-map.jpg" width="356" height="433" loading="lazy" alt="Occupancy map of the building seen from above in RViz"><figcaption>The map, built by driving through every room.</figcaption></figure>
+<figure><video src="media/obstacle.mp4" poster="img/obstacle-poster.jpg" width="624" height="720" controls muted loop playsinline preload="none" aria-label="Robot avoiding obstacles in the simulated building"></video><figcaption>Obstacle avoidance, sped up. The robot stops before an obstacle and turns to the freer side.</figcaption></figure>
+<figure class="stack"><svg id="turtle" viewBox="0 0 520 250" role="img" aria-label="Circle, square and spiral paths"></svg><figcaption style="margin-top:0">Smart turtle controller: circles, squares and spirals driven by a custom ROS 2 message, with a Qt app to change the pattern and speed while it runs.</figcaption><p class="tools" style="margin-top:0">Built with ROS 2 Jazzy, Gazebo Harmonic, Nav2, slam_toolbox, RViz, URDF, Python and Qt.</p></figure>
+</div>
+</div></div>
+</article>
+
+<article class="proj" id="page-forklift" hidden>
+<style>
+.shots{display:grid;grid-template-columns:minmax(0,1.33fr) minmax(0,1fr);gap:clamp(20px,3vw,40px);margin-top:clamp(26px,3.4vw,44px);align-items:start}
+.shots>div{display:grid;gap:clamp(20px,3vw,36px)}.shots img{width:100%;height:auto;background:#fff}
+@media(max-width:600px){.shots{grid-template-columns:minmax(0,1fr)}}
+</style>
+<div class="band"><div class="in">
+<div class="two">
+<div><h1 tabindex="-1">Autonomous forklift car</h1><p class="meta">IEEE team project at Benha Faculty of Engineering.</p></div>
+<p class="lead">It steers itself between walls: ultrasonic sensors feed a PID loop that corrects the left and right wheel speeds. A servo lifts the fork on a printed rack and pinion, and a Bluetooth remote switches between driving by hand and driving itself.</p>
+</div>
+<div class="shots">
+<div>
+<figure><img src="img/forklift-cad.jpg" width="689" height="537" loading="lazy" alt="CAD model of a four-wheeled car with a fork on the front, ultrasonic sensors and a purple sheet-metal chassis"><figcaption>The full CAD assembly, fork lowered.</figcaption></figure>
+<figure><img src="img/forklift-fea.jpg" width="985" height="642" loading="lazy" alt="Displacement plot of the fork under load, blue at the crossbar and red at the tips"><figcaption>Load study on the fork: blue stays still, red bends the most. The bend is drawn exaggerated.</figcaption></figure>
+</div>
+<div>
+<figure><img src="img/forklift-print.jpg" width="720" height="860" loading="lazy" alt="Blue printed parts on the printer bed: fork guide, racks, pinion and fork"><figcaption>Fork guide, racks, pinion and fork on the printer bed.</figcaption></figure>
+<figure><img src="img/forklift-chassis.jpg" width="681" height="476" loading="lazy" alt="Sheet-metal chassis with folded legs and a cut-out fan grille"><figcaption>The chassis folds from a single galvanized sheet.</figcaption></figure>
+</div>
+</div>
+<dl class="spec"><div><dt>Chassis</dt><dd>Folded sheet metal, with a geared DC motor at each wheel.</dd></div><div><dt>Lift</dt><dd>A servo turns a pinion that raises the fork on printed racks.</dd></div><div><dt>Control</dt><dd>An Arduino Mega reads the sensors and drives the motors.</dd></div><div><dt>Power</dt><dd>A rechargeable Li-ion pack on board.</dd></div></dl>
+</div></div>
+</article>
+
+<article class="proj" id="page-amm" hidden>
+<style>
+.amm{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(28px,5vw,72px);align-items:center}
+.amm img{width:min(100%,430px);height:auto;margin-inline:auto}
+@media(max-width:820px){.amm{grid-template-columns:minmax(0,1fr)}.amm figure{order:2}.amm img{width:min(78%,340px)}}
+</style>
+<div class="band tint"><div class="in amm">
+<figure><img src="img/omni-wheel.webp" width="940" height="1041" loading="lazy" alt="CAD model of an omni wheel: two teal plates with red barrel rollers around the rim"><figcaption style="margin-inline:auto;max-width:44ch">Our omni wheel in SolidWorks: two plates of barrel rollers, offset so that one roller is always on the floor.</figcaption></figure>
+<div class="stack"><div><h1 tabindex="-1">Autonomous mobile manipulator</h1><p class="meta">Industrial Automation course project, in progress.</p></div>
+<p class="lead">The brief is a robot arm on a mobile base that carries parts between a storage bay, a CNC machine and an output pallet.</p>
+<p>Our team has the base: the chassis, the drive system and the wheels. Omni wheels let it slide sideways to line up with a machine without turning first.</p></div>
+</div></div>
+</article>
+
+<article class="proj" id="page-sorter" hidden>
+<style>
+.lab{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(28px,4.5vw,64px);align-items:start}.lab .row{margin-top:16px}
+@media(max-width:820px){.lab{grid-template-columns:minmax(0,1fr)}}@media(max-width:600px){#cell text{font-size:28px}}
+</style>
+<div class="band"><div class="in lab">
+<div class="stack"><div><h1 tabindex="-1">Pneumatic <span class="nb">pick-and-place</span> sorter</h1><p class="meta">SolidWorks and Automation Studio.</p></div>
+<p class="lead">Boxes arrive on a centre conveyor. A pair of proximity sensors, one above the other, tells small from large, and a pneumatic gantry moves small boxes to the right belt and large ones to the left.</p>
+<p>The cell is modelled in SolidWorks, and its ladder logic runs in Automation Studio.</p></div>
+<div>
+<svg class="scene" id="cell" viewBox="0 0 760 390" role="img" aria-label="Front view of the sorting cell: a gantry over the conveyors, with sensors beside the centre one"></svg>
+<div class="row"><button type="button" id="small">Send a small box</button><button type="button" id="large">Send a large box</button></div>
+<p class="state" id="cellsay" aria-live="polite">A small box blocks only the lower sensor, so it will go right.</p>
+<p class="note">Simplified animation of one sorting cycle.</p>
+</div>
+</div></div>
+</article>
+
+<article class="proj" id="page-motor" hidden>
+<style>
+.dials{display:grid;gap:14px;margin-top:22px}.dials label{display:grid;grid-template-columns:minmax(0,12.5em) minmax(0,1fr);gap:0 16px;align-items:center;font-weight:600}.dials small{display:block;font-weight:400;font-size:15px;line-height:1.35;color:var(--mute)}
+.dials input{width:100%;height:44px;margin:0;background:none;accent-color:var(--accent)}
+.read{display:grid;gap:6px;margin-top:16px}.read div{display:grid;grid-template-columns:9em minmax(0,1fr);gap:12px}.read dt{color:var(--mute)}.read dd{font-weight:600}
+#chart{width:100%;height:clamp(270px,31vw,370px);font:15px "IBM Plex Sans","Segoe UI",sans-serif}#chart text{stroke:var(--deep);stroke-width:5px;paint-order:stroke;stroke-linejoin:round}
+</style>
+<div class="band deep"><div class="in lab">
+<div class="stack"><div><h1 tabindex="-1">Motor speed control</h1><p class="meta">Digital Control course project, simulated in Proteus.</p></div>
+<p class="lead">An Arduino holds a DC motor at the speed set on a dial. It counts encoder pulses, runs a PID loop and drives the motor. We tuned it by hand first, then designed a second controller by root locus.</p>
+<div><div class="row" id="presets" role="group" aria-label="Controller"></div>
+<div class="dials"><label for="kp"><span>Proportional<small>reacts to the error now</small></span><input type="range" id="kp" min="0" max="8" step="0.05"></label>
+<label for="ki"><span>Integral<small>removes the error left over</small></span><input type="range" id="ki" min="0" max="4" step="0.02"></label>
+<label for="kd"><span>Derivative<small>damps quick changes</small></span><input type="range" id="kd" min="0" max="0.3" step="0.01"></label></div></div></div>
+<figure><svg id="chart" role="img" aria-label="Motor speed over time, with the target speed and the moment a load is applied"></svg>
+<dl class="read" aria-live="polite"><div><dt>Reaching the target</dt><dd id="r1"></dd></div><div><dt>Under load</dt><dd id="r2"></dd></div></dl>
+<figcaption>Move the gains and see the motor respond. It runs in your browser on the motor model we identified from our first run.</figcaption></figure>
+</div></div>
+</article>
+
+<article class="proj" id="page-pendulum" hidden>
+<style>
+.duo{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);margin-top:clamp(26px,3.4vw,44px);align-items:start}.duo img{width:100%;height:auto}.duo .row{margin-top:14px}
+@media(max-width:820px){.duo{grid-template-columns:minmax(0,1fr)}}
+</style>
+<div class="band"><div class="in">
+<div class="two">
+<div><h1 tabindex="-1">Inverted pendulum</h1><p class="meta">Automatic Control course, team project.</p></div>
+<div class="stack"><p class="lead">The cart runs along pipe rails to keep a pole upright. A motion sensor measures the pole's angle, and an Arduino drives the cart with a stepper motor and a belt.</p>
+<p>We derived the equations of motion, put them in state-space form and tuned a PID controller in Simulink. We printed and assembled the hardware from <a href="https://www.instructables.com/Inverted-Pendulum-Control-Theory-and-Dynamics/">KousheekC's open design on Instructables</a>.</p></div>
+</div>
+<div class="duo">
+<figure><img src="img/pendulum.jpg" width="1280" height="605" loading="lazy" alt="The team's rig on a workshop table: a white pole on a printed cart, green pipe rails, a stepper motor, a power supply and an Arduino on a breadboard"><figcaption>Our build on the bench, with the stepper motor at the right end of the rail.</figcaption></figure>
+<div><svg class="scene" id="pole" viewBox="0 0 760 340" role="img" aria-label="A pole balancing on a cart on a rail"></svg>
+<div class="row"><button type="button" id="pl">Push left</button><button type="button" id="pr">Push right</button><button type="button" id="pc">Turn control off</button></div>
+<p class="state" id="polesay" aria-live="polite">Balanced. Push the pole to see the cart catch it.</p>
+<p class="note">A simulation of our model and controller. An extra loop, added for this page, brings the cart back to the centre.</p></div>
+</div>
+</div></div>
+</article>
+
+<style>
+.more{background:var(--bar)}.more .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px 32px;padding-block:24px 28px}
+.more a{text-decoration:none;color:var(--mute);font-size:16px}.more a b{display:block;color:var(--ink);font:600 clamp(19px,2vw,24px)/1.25 "IBM Plex Serif",Georgia,serif;margin-top:4px}.more a:hover b{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.2em}.more a+a{text-align:right}
+.end{background:var(--suit);color:#f3f2f7;padding-block:clamp(38px,5vw,60px)}.end .in{display:grid;grid-template-columns:minmax(0,250px) minmax(0,1fr);gap:16px clamp(24px,5vw,64px)}.end h2{font-size:clamp(25px,2.5vw,30px)}
+.end .mail{font:500 clamp(20px,2.6vw,28px)/1.3 "IBM Plex Serif",Georgia,serif;overflow-wrap:anywhere}.end p+p{margin-top:10px}.end p{color:#cfcdda}.end a{color:#f3f2f7}
+@media(max-width:860px){.end .in{grid-template-columns:minmax(0,1fr)}}
+</style>
+<nav class="more pad" id="more" aria-label="Other projects" hidden><div class="in"></div></nav>
+<footer class="end pad" id="contact"><div class="in"><h2>Contact</h2><div>
+<p class="mail"><a href="mailto:ismaelabouzaid66@gmail.com">ismaelabouzaid66@gmail.com</a></p>
+<p><a href="https://www.linkedin.com/in/ismael-abouzaid-658924261">linkedin.com/in/ismael-abouzaid-658924261</a></p>
+<p>Benha, Egypt</p></div></div></footer>
+<script>
+{
+let loadRobot=()=>{};const $=id=>document.getElementById(id),still=matchMedia('(prefers-reduced-motion:reduce)');
+const ease=t=>t<.5?4*t*t*t:1-Math.pow(-2*t+2,3)/2,wait=ms=>new Promise(r=>setTimeout(r,ms));
+const tween=(ms,f)=>new Promise(r=>{if(still.matches){f(1);setTimeout(r,ms?300:0);return}
+  const t0=performance.now();const go=n=>{const t=Math.min(1,Math.max(0,(n-t0)/ms));f(ease(t));t<1?requestAnimationFrame(go):r()};requestAnimationFrame(go)});
+
+/* ---- turtle patterns ---- */
+{let sp='';for(let a=0;a<=Math.PI*7;a+=.12){const r=2+a*3.2;sp+=(a?'L':'M')+(430+r*Math.cos(a)).toFixed(1)+' '+(125+r*Math.sin(a)).toFixed(1)}
+$('turtle').innerHTML=`<rect width="520" height="250" fill="#4556ff"/><g fill="none" stroke="#c9d0ff" stroke-width="4" stroke-linejoin="round"><circle cx="94" cy="125" r="70"/><path d="M198 58h134v134H198z"/><path d="${sp}"/></g>`}
+
+/* ---- ANUBIS in 3D ---- */
+{
+const POSE={walk:['Walking',[0,30,60],[0,30,60],'Walking. The hips swing forward and the knees stay slightly bent.'],
+hybrid:['Climbing',[0,55,100],[0,15,35],'Climbing. The front legs fold and the rear legs stretch, so the body stays level on a step.'],
+squat:['Squatting',[0,75,150],[0,75,150],'Squatting. The knees fold and the body drops close to the ground.'],
+sprawl:['Sprawling',[25,45,90],[25,45,90],'Sprawling. The hips roll outwards and the feet spread for a wider stance.']};
+const stage=$('stage'),cv=$('bot');let now='walk',move=null;
+$('poses').innerHTML=Object.entries(POSE).map(([k,p])=>`<button type="button" data-p="${k}" aria-pressed="${k==='walk'}">${p[0]}</button>`).join('');
+const pick=k=>{now=k;for(const b of $('poses').children)b.setAttribute('aria-pressed',b.dataset.p===k);$('say').textContent=POSE[k][3];if(move)move(k);else $('still').src='img/robot-'+k+'.webp'};
+$('poses').addEventListener('click',e=>{const b=e.target.closest('button');if(b)pick(b.dataset.p)});
+
+const start=J=>{
+const T=THREE,rd=new T.WebGLRenderer({canvas:cv,alpha:true,antialias:true});
+rd.outputEncoding=T.sRGBEncoding;rd.toneMapping=T.ACESFilmicToneMapping;rd.toneMappingExposure=1.12;rd.shadowMap.enabled=true;rd.shadowMap.type=T.PCFSoftShadowMap;
+const sc=new T.Scene(),cam=new T.PerspectiveCamera(22,1,.1,60);
+/* a small light room, for reflections on the dome and the gold */
+const room=new T.Scene();room.background=new T.Color(0x0f0d0a);const lamp=(w,h,d,x,y,z,v)=>{const m=new T.Mesh(new T.BoxGeometry(w,h,d),new T.MeshBasicMaterial());m.material.color.setScalar(v);m.position.set(x,y,z);room.add(m)};
+lamp(6,.2,6,0,7,-1,7);lamp(.2,4,5,-7,3,2,5);lamp(6,3,.2,2,3,8,3.4);lamp(.2,3,4,8,2,-2,3);lamp(9,.2,9,0,-3,0,.35);
+const pm=new T.PMREMGenerator(rd);sc.environment=pm.fromScene(room,.03).texture;
+/* the sun is behind the robot, so shadows fall towards the viewer */
+const fill=new T.DirectionalLight(0xffffff,1.05);fill.position.set(3,4,7);sc.add(fill);
+const key=new T.DirectionalLight(0xffe6c4,2.2);key.position.set(-2.4,7,-3.6);key.castShadow=true;key.shadow.mapSize.set(2048,2048);key.shadow.radius=5;key.shadow.bias=-.0006;
+Object.assign(key.shadow.camera,{left:-3.4,right:3.4,top:3.4,bottom:-3.4,near:1,far:18});sc.add(key);
+const M=(c,r,m)=>new T.MeshStandardMaterial({color:new T.Color(c).convertSRGBToLinear(),roughness:r,metalness:m}),blk=M(0x181a1d,.42,.25),gold=M(0xe39a2c,.34,.55),tyre=M(0x2c2f31,.8,0),srv=M(0x4a4f54,.6,.1),lens=M(0x0a1524,.08,.5);
+const dec=s=>Uint8Array.from(atob(s),c=>c.charCodeAt(0)).buffer,G={};
+for(const k in J){const g=new T.BufferGeometry(),p=new Int16Array(dec(J[k].p)),n=new Int16Array(dec(J[k].m));
+g.setAttribute('position',new T.BufferAttribute(Float32Array.from(p,v=>v/100),3));g.setAttribute('normal',new T.BufferAttribute(Float32Array.from(n,v=>v/32767),3));g.setIndex(new T.BufferAttribute(new Uint16Array(dec(J[k].i)),1));G[k]=g}
+const add=(to,g,m,x=0,y=0,z=0)=>{const o=new T.Mesh(g,m);o.position.set(x,y,z);o.castShadow=o.receiveShadow=true;to.add(o);return o},grp=(to,x=0,y=0,z=0)=>{const g=new T.Group();g.position.set(x,y,z);to.add(g);return g};
+const box=new T.BoxGeometry(20,40.3,35.5),sleeve=new T.CylinderGeometry(13,13,28,40).rotateX(Math.PI/2),horn=new T.CylinderGeometry(7,7,12,28).rotateX(Math.PI/2);
+const turn=grp(sc),bot=grp(turn);bot.scale.setScalar(.01);
+add(bot,G.body,blk);add(bot,G.visor,gold);add(bot,G.lens,lens);add(bot,G.lid,blk,0,30.5);add(bot,G.rim,gold,0,30.5);
+/* one leg, mirrored to the four corners; the frames are those of the CAD assembly */
+const legs=[[1,1],[1,-1],[-1,1],[-1,-1]].map(([sx,sz])=>{const s=grp(bot);s.scale.set(sx,1,sz);
+const rs=add(s,box,srv,25.45,0,36);rs.rotation.y=Math.PI/2;
+const roll=grp(s,68.5,-10,36);add(roll,G.bracket,blk);add(roll,box,srv,0,.05,5.45);add(roll,G.cap,gold,0,0,20.35);add(roll,horn,srv,0,-10,29);
+const hip=grp(roll,0,-10,35.5);add(hip,G.thigh,blk);add(hip,box,srv,0,-69.95,0);add(hip,G.cap,gold,0,-70,14.85);add(hip,G.inner,gold,0,-70,-14.9);add(hip,horn,srv,0,-80,23);
+const knee=grp(hip,0,-80,30);add(knee,G.shank,blk);add(knee,sleeve,gold,0,-80,-24);
+const w=add(knee,G.wheel,tyre,0,-80,9);return{front:sx>0,roll,hip,knee,w}});
+const floor=new T.Mesh(new T.PlaneGeometry(30,30),new T.ShadowMaterial({opacity:.34}));floor.rotation.x=-Math.PI/2;floor.receiveShadow=true;sc.add(floor);
+const stair=grp(turn),stone=M(0x2b8277,.95,0),slab=(x,w,k)=>{const o=new T.Mesh(new T.BoxGeometry(w,1,2.7),stone);o.position.x=x;o.castShadow=o.receiveShadow=true;o.k=k;stair.add(o);return o},steps=[slab(1,.96,1)];
+const cur={f:[0,75,150],r:[0,75,150]},v=new T.Vector3(),R=Math.PI/180;let yaw=.62,tilt=.27,dirty=0;
+const pose=()=>{let lo=1e9,fr=1e9;bot.position.y=0;for(const l of legs){const a=l.front?cur.f:cur.r;l.roll.rotation.x=-a[0]*R;l.hip.rotation.z=a[1]*R;l.knee.rotation.z=-a[2]*R}
+bot.updateMatrixWorld(true);for(const l of legs){const c=l.front?cur.f:cur.r;l.w.getWorldPosition(v);const y=v.y-.25*Math.cos(c[0]*R)-.06*Math.sin(c[0]*R);lo=Math.min(lo,y);if(l.front)fr=Math.min(fr,y)}
+bot.position.y=-lo;const h=fr-lo;stair.visible=h>.012;for(const s of steps){s.scale.y=Math.max(.001,h*s.k);s.position.y=h*s.k/2}};
+const draw=()=>{if(!dirty){dirty=1;requestAnimationFrame(()=>{dirty=0;const d=stage.clientWidth/stage.clientHeight<1.15?12.2:10.3;turn.rotation.y=-yaw;cam.position.set(0,.81+Math.sin(tilt)*d,Math.cos(tilt)*d);cam.lookAt(0,.81,0);rd.render(sc,cam)})}};
+const fit=()=>{const w=cv.clientWidth,h=cv.clientHeight;if(!w||!h)return;rd.setPixelRatio(Math.min(2,devicePixelRatio||1));rd.setSize(w,h,false);cam.aspect=w/h;cam.updateProjectionMatrix();draw()};
+let run=0;move=(k,ms=900)=>{const id=++run,a=JSON.parse(JSON.stringify(cur)),b={f:POSE[k][1],r:POSE[k][2]};return tween(ms,t=>{if(id!==run)return;for(const s of['f','r'])for(let i=0;i<3;i++)cur[s][i]=a[s][i]+(b[s][i]-a[s][i])*t;pose();draw()})};
+let at=null;cv.addEventListener('pointerdown',e=>{at=[e.clientX,e.clientY];cv.setPointerCapture(e.pointerId)});
+cv.addEventListener('pointermove',e=>{if(!at)return;yaw-=(e.clientX-at[0])*.009;if(e.pointerType==='mouse')tilt=Math.min(1.2,Math.max(.03,tilt+(e.clientY-at[1])*.006));at=[e.clientX,e.clientY];draw()});
+for(const n of['pointerup','pointercancel'])cv.addEventListener(n,()=>at=null);
+cv.addEventListener('keydown',e=>{const d={ArrowLeft:-.16,ArrowRight:.16}[e.key];if(d){yaw+=d;draw();e.preventDefault()}});
+cv.addEventListener('webglcontextlost',()=>{stage.classList.remove('on');move=null;$('still').src='img/robot-'+now+'.webp'});
+const seen=new ResizeObserver(fit);seen.observe(stage);pose();fit();stage.classList.add('on');move(now,1300);
+};
+/* the model and its library load only when this page is opened */
+let asked=false;loadRobot=()=>{if(asked)return;asked=true;const lib=document.createElement('script');lib.src='https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js';
+const plain=()=>{if(!stage.classList.contains('on'))$('still').src='img/robot-'+now+'.webp'};lib.onerror=plain;
+lib.onload=()=>fetch('robot.json').then(r=>r.json()).then(start).catch(plain);document.head.append(lib)};
+}
+
+/* ---- pneumatic sorter ---- */
+{
+const belt=x=>`<g fill="none" stroke="var(--mute)" stroke-width="5"><path d="M${x-52} 292v64M${x+52} 292v64M${x-52} 326h104"/></g><rect x="${x-78}" y="270" width="156" height="24" rx="12" fill="var(--ink)"/><g fill="var(--tint)"><circle cx="${x-66}" cy="282" r="5"/><circle cx="${x+66}" cy="282" r="5"/></g>`;
+$('cell').innerHTML=`<path d="M0 356h760v34H0z" fill="var(--line)"/><g fill="var(--floor)"><path d="M22 40h18v316H22zM720 40h18v316h-18zM12 30h736v22H12z"/></g>${belt(130)}${belt(380)}${belt(630)}
+<g font-family="IBM Plex Sans,Segoe UI,sans-serif" font-size="19" fill="var(--ink)" text-anchor="middle"><text x="130" y="379">Large</text><text x="380" y="379">Arriving</text><text x="630" y="379">Small</text></g>
+<path d="M486 178h8v178h-8z" fill="var(--mute)"/>
+<g id="s2"><path d="M412 200h68" stroke="var(--mute)" stroke-width="3" stroke-dasharray="7 6"/><rect x="474" y="189" width="32" height="22" rx="3" fill="var(--ink)"/><circle cx="496" cy="200" r="5" fill="var(--mute)"/></g>
+<g id="s1"><path d="M412 248h68" stroke="var(--mute)" stroke-width="3" stroke-dasharray="7 6"/><rect x="474" y="237" width="32" height="22" rx="3" fill="var(--ink)"/><circle cx="496" cy="248" r="5" fill="var(--mute)"/></g>
+<g id="bx"><rect id="bxr" fill="#c98f4e"/><path id="bxt" fill="#a8733a"/></g>
+<g id="car"><rect x="-46" y="22" width="92" height="38" rx="4" fill="var(--ink)"/><rect x="-15" y="60" width="30" height="50" fill="var(--mute)"/><path d="M-15 70h30M-15 100h30" stroke="var(--tint)" stroke-width="3"/><rect id="rod" x="-4.500" y="110" width="9" height="20" fill="var(--ink)"/><g id="pad"><rect x="-26" y="0" width="52" height="8" fill="var(--ink)"/><path d="M-18 8h12l3 8h-18zM6 8h12l3 8H3z" fill="var(--accent)"/></g></g>`;
+const st={x:380,z:132,bx:380,by:270,k:1,o:1,big:false},home=132,lift=113;
+const show=()=>{const w=st.big?86:58,h=st.big?88:42;$('car').setAttribute('transform',`translate(${st.x})`);$('rod').setAttribute('height',Math.max(0,st.z-110));$('pad').setAttribute('transform',`translate(0 ${st.z})`);
+$('bx').setAttribute('transform',`translate(${st.bx} ${st.by}) scale(${st.k})`);$('bx').setAttribute('opacity',st.o);const r=$('bxr');r.setAttribute('x',-w/2);r.setAttribute('y',-h);r.setAttribute('width',w);r.setAttribute('height',h);$('bxt').setAttribute('d',`M-5 ${-h}h10v${h}h-10z`)};
+const led=(id,on)=>{const g=$(id);g.children[0].setAttribute('stroke',on?'var(--accent)':'var(--mute)');g.children[2].setAttribute('fill',on?'#ff6a3d':'var(--mute)');g.children[0].setAttribute('stroke-dasharray',on?'none':'7 6')};
+const to=(ms,o)=>{const a={...st};return tween(ms,t=>{for(const k in o)st[k]=a[k]+(o[k]-a[k])*t;show()})};let busy=false;
+const lock=v=>{busy=v;for(const b of[$('small'),$('large')])b.setAttribute('aria-disabled',v)};
+const cycle=async big=>{if(busy)return;lock(true);const say=$('cellsay'),h=big?88:42,side=big?130:630,down=270-h-16;
+led('s1',0);led('s2',0);Object.assign(st,{big,bx:380,by:236,k:.6,o:0});say.textContent='A box arrives on the centre conveyor.';await to(700,{by:270,k:1,o:1});
+led('s1',1);led('s2',big);say.textContent=big?'Both sensors blocked: a large box, to the left belt.':'Only the lower sensor blocked: a small box, to the right belt.';await wait(650);
+await to(420,{z:down});await wait(160);await to(420,{z:lift,by:270-(down-lift)});led('s1',0);led('s2',0);
+await to(820,{x:side,bx:side});await to(420,{z:down,by:270});await wait(140);await to(320,{z:home});
+await to(760,{x:380});const a=st.by;await tween(520,t=>{st.k=1+.22*t;st.o=1-t;st.by=a+16*t;show()});say.textContent='Ready for the next box.';lock(false)};
+show();led('s1',1);$('small').onclick=()=>cycle(false);$('large').onclick=()=>cycle(true);
+}
+
+/* ---- motor PID ---- */
+{
+const Km=1.711,tau=1.921,T=.05,ref=150.1,END=15,A=Math.exp(-T/tau),PRE={'Hand-tuned':[1.5,1,.05],'Root locus':[1.35,1.06,0],'P only':[1.5,0,0]};
+const sim=(Kp,Ki,Kd)=>{let y=0,I=0,yp=0,acc=0,n=0,last=0;const o=[];for(let k=0;k<=END/T;k++){const c=Math.floor(acc+1e-9)-n;n+=c;const m=c*6,e=ref-m,d=-Kd*(m-yp)/T;yp=m;const N=I+Ki*T*e;let u=Kp*e+N+d;if(u>=0&&u<=255)I=N;u=Math.min(255,Math.max(0,u));o.push([k*T,y,m,u]);const y0=y;y=A*y+Km*(1-A)*(u-(k*T>=10?40:0));y=Math.max(0,y);acc+=(y0+y)/12}return o};
+const mean=a=>a.reduce((s,v)=>s+v,0)/a.length,cut=(o,a,b)=>o.filter(p=>p[0]>=a&&p[0]<b).map(p=>p[1]/ref);
+/* what the curve shows, in words */
+const words=(o,ki)=>{const pre=cut(o,0,10),late=cut(o,7,10),peak=Math.max(...pre),swing=Math.max(...late)-Math.min(...late),level=mean(late),after=cut(o,13.5,16),end=mean(after),low=Math.min(...cut(o,10,16));
+const a=swing>.12?'It keeps swinging around the target.':level<.05?'The motor does not start.':level<.95?'It settles short of the target.':peak<1.012?'It climbs to the target and stays there.':peak<1.12?'It passes the target slightly, then settles.':'It overshoots the target, then settles.';
+const b=level<.05?'There is no speed to lose.':swing>.12?'It goes on swinging.':end>level-.03?low<level-.12?'It slows down, then recovers its speed.':'It dips a little, then recovers.':ki>0?'It slows down and recovers slowly.':'It slows down and stays slower.';return[a,b]};
+const draw=()=>{const g=['kp','ki','kd'].map(i=>+$(i).value);['kp','ki','kd'].forEach((i,j)=>{const f=g[j]/$(i).max;$(i).setAttribute('aria-valuetext',f===0?'off':f<.34?'low':f<.67?'medium':'high')});
+for(const b of $('presets').children)b.setAttribute('aria-pressed',PRE[b.textContent].every((v,i)=>Math.abs(v-g[i])<1e-6));
+const o=sim(...g),W=$('chart').clientWidth||600,H=$('chart').clientHeight||300,L=14,Rr=4,Tp=26,B=28,top=Math.max(200,Math.ceil(Math.max(...o.map(p=>p[2]))/50)*50),X=t=>L+(W-L-Rr)*t/END,Y=v=>H-B-(H-B-Tp)*v/top,line=k=>o.map((p,i)=>(i?'L':'M')+X(p[0]).toFixed(1)+' '+Y(p[k]).toFixed(1)).join('');
+$('chart').innerHTML=`<path d="M${L} ${Tp-8}V${H-B}H${W-Rr}" fill="none" stroke="var(--mute)" stroke-width="1.500"/><text x="${L}" y="${Tp-14}" fill="var(--mute)">speed</text><text x="${W-Rr}" y="${H-8}" text-anchor="end" fill="var(--mute)">time</text>
+<path d="M${L} ${Y(ref)}H${W-Rr}" stroke="#e9f5f2" stroke-width="1.500" stroke-dasharray="6 6"/><path d="M${X(10)} ${Tp}V${H-B}" stroke="var(--mute)" stroke-width="1.500"/><text x="${X(10)-8}" y="${Y(18)}" text-anchor="end" fill="#e9f5f2">load applied</text>
+<path d="${line(2)}" fill="none" stroke="#7fb8ae" stroke-width="1.500"/><path d="${line(1)}" fill="none" stroke="var(--accent)" stroke-width="3.500" stroke-linejoin="round"/>
+<text x="${W-Rr}" y="${Y(ref)-15}" text-anchor="end" fill="#e9f5f2">target speed</text><text x="${X(1.7)}" y="${Y(75)-6}" fill="var(--accent)" font-weight="600">motor speed</text><text x="${X(1.7)}" y="${Y(75)+15}" fill="#7fb8ae">encoder reading</text>`;
+[$('r1').textContent,$('r2').textContent]=words(o,g[1])};
+$('presets').innerHTML=Object.keys(PRE).map(k=>`<button type="button">${k}</button>`).join('');
+const use=k=>{['kp','ki','kd'].forEach((i,j)=>$(i).value=PRE[k][j]);draw()};
+$('presets').addEventListener('click',e=>{const b=e.target.closest('button');if(b)use(b.textContent)});for(const i of['kp','ki','kd'])$(i).addEventListener('input',draw);
+use('Hand-tuned');const wide=new ResizeObserver(draw);wide.observe($('chart'));
+}
+
+/* ---- inverted pendulum: the project's non-linear model and PID gains, plus an outer loop on the cart ---- */
+{
+const M=.25,m=.03,l=.15,J=9e-4+m*l*l,b=.1,g=9.81,ml=m*l,S=760,END=.36,s={th:0,w:0,x:0,v:0,i:0};let on=true,go=0,prev=0;
+$('pole').innerHTML=`<path d="M0 306h760v34H0z" fill="var(--line)"/><g fill="var(--floor)"><rect x="40" y="258" width="30" height="50" rx="3"/><rect x="690" y="258" width="30" height="50" rx="3"/></g><path d="M58 268h644M58 292h644" stroke="var(--mute)" stroke-width="9"/><path d="M380 18v226" stroke="var(--mute)" stroke-width="2" stroke-dasharray="4 8"/>
+<g id="ct"><rect x="-46" y="248" width="92" height="54" rx="5" fill="var(--floor)"/><g id="pd"><rect x="-9" y="-228" width="18" height="240" rx="9" fill="var(--ink)"/><rect x="-8" y="-216" width="16" height="22" rx="2" fill="var(--accent)"/></g><circle cy="262" r="6" fill="var(--tint)"/></g>`;
+const show=()=>{$('ct').setAttribute('transform',`translate(${(380+s.x*S).toFixed(2)})`);$('pd').setAttribute('transform',`translate(0 262) rotate(${(s.th*180/Math.PI).toFixed(3)})`)};
+const step=n=>{const dt=Math.min(.05,Math.max(.001,(n-prev)/1000));prev=n;const N=Math.ceil(dt/.002),h=dt/N;for(let k=0;k<N;k++){
+const e=s.th+.5*s.x+.1*s.v;let u=0;if(on){s.i+=e*h;u=Math.max(-12,Math.min(12,75*e+150*s.i+4*s.w))}
+const c=Math.cos(s.th),n1=Math.sin(s.th),p=u+ml*s.w*s.w*n1-(on?b:1.2)*s.v,q=ml*g*n1-(on?0:2e-4*s.w),d=(M+m)*J-ml*c*ml*c;
+s.v+=(J*p-ml*c*q)/d*h;s.w+=((M+m)*q-ml*c*p)/d*h;s.x+=s.v*h;s.th+=s.w*h;
+if(Math.abs(s.x)>END){s.x=Math.sign(s.x)*END;s.v=0}if(Math.abs(s.th)>1.68){s.th=Math.sign(s.th)*1.68;s.w*=-.3}}show();
+if(on&&Math.abs(s.th)>1.2){on=false;$('pc').textContent='Turn control on';$('polesay').textContent='Too hard a push: the pole fell. Turn the control on to lift it again.'}
+const calm=on?Math.abs(s.th)<.002&&Math.abs(s.w)<.01&&Math.abs(s.x)<.002&&Math.abs(s.v)<.004:Math.abs(s.th)>1.66&&Math.abs(s.w)<.25;
+if(calm){go=0;$('polesay').textContent=on?'Balanced again, with the cart back at the centre.':'It fell. Turn the control on to lift it again.'}else go=requestAnimationFrame(step)};
+const wake=()=>{if(!go){prev=performance.now();go=requestAnimationFrame(step)}};
+const push=d=>{if(!on){$('polesay').textContent='The control is off, so nothing will catch the pole.'}else $('polesay').textContent='The cart runs after the pole to get back under it.';s.w+=d*1.5;wake()};
+$('pl').onclick=()=>push(-1);$('pr').onclick=()=>push(1);
+$('pc').onclick=async e=>{const b=e.currentTarget;if(on){on=false;b.textContent='Turn control on';$('polesay').textContent='Control off.';if(Math.abs(s.th)<.01)s.w+=.12;wake()}
+else{cancelAnimationFrame(go);go=0;b.textContent='Turn control off';const a={...s};await tween(700,t=>{s.th=a.th*(1-t);s.x=a.x*(1-t);show()});Object.assign(s,{th:0,w:0,x:0,v:0,i:0});on=true;show();$('polesay').textContent='Balanced. Push the pole to see the cart catch it.'}};
+show();
+}
+
+/* ---- pages: each project opens at its own address, such as #anubis ---- */
+{
+const P=[['anubis','ANUBIS'],['navigation','Robot navigation in ROS 2'],['forklift','Autonomous forklift car'],['amm','Autonomous mobile manipulator'],['sorter','Pneumatic pick-and-place sorter'],['motor','Motor speed control'],['pendulum','Inverted pendulum']];
+let at=-1,homeY=0;
+const route=first=>{const h=location.hash.slice(1),i=P.findIndex(p=>p[0]===h);if(at<0&&i>=0)homeY=scrollY;
+document.documentElement.className='';$('home').hidden=i>=0;$('pbar').hidden=$('more').hidden=i<0;P.forEach((p,k)=>$('page-'+p[0]).hidden=k!==i);
+if(i>=0){const n=P.length,a=P[(i+n-1)%n],b=P[(i+1)%n];$('more').firstElementChild.innerHTML=`<a href="#${a[0]}">Previous project<b>${a[1]}</b></a><a href="#${b[0]}">Next project<b>${b[1]}</b></a>`;
+scrollTo(0,0);if(first!==true)$('page-'+h).querySelector('h1').focus({preventScroll:true});if(h==='anubis')loadRobot()}
+else{const s=h&&$(h==='experience'?'leadership':h);if(s)s.scrollIntoView();else if(at>=0)scrollTo(0,h?0:homeY)}
+at=i};
+addEventListener('hashchange',route);route(true);
+}
+}
+</script>
+</body>
+</html>
