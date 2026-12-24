@@ -258,12 +258,18 @@ a{color:inherit;text-decoration-thickness:1px;text-underline-offset:.22em}a:hove
 <article class="proj" id="page-sorter" hidden>
 <style>
 .lab{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(28px,4.5vw,64px);align-items:start}.lab .row{margin-top:16px}
+.lab+.lab{margin-top:clamp(34px,4.6vw,64px);padding-top:clamp(30px,4vw,54px);border-top:1.5px solid var(--line)}.clip{width:100%;height:auto;border-radius:4px;background:#e6e9f0}
 @media(max-width:820px){.lab{grid-template-columns:minmax(0,1fr)}}@media(max-width:600px){#cell text{font-size:28px}}
 </style>
 <div class="band"><div class="in lab">
 <div class="stack"><div><h1 tabindex="-1">Pneumatic <span class="nb">pick-and-place</span> sorter</h1><p class="meta">SolidWorks and Automation Studio.</p></div>
-<p class="lead">Boxes arrive on a centre conveyor. A pair of proximity sensors, one above the other, tells small from large, and a pneumatic gantry moves small boxes to the right belt and large ones to the left.</p>
+<p class="lead">Boxes arrive on a centre conveyor. A pneumatic gantry lifts each one with a suction cup and moves small boxes to the right belt and large ones to the left.</p>
 <p>The cell is modelled in SolidWorks, and its ladder logic runs in Automation Studio.</p></div>
+<figure><video class="clip" data-auto src="media/sorter-cad.mp4" poster="img/sorter-cad.jpg" width="1120" height="880" controls muted loop playsinline preload="none" aria-label="SolidWorks model of the sorting cell in motion"></video><figcaption>The SolidWorks assembly running one sorting cycle: first a small box, then a large one.</figcaption></figure>
+</div>
+<div class="in lab">
+<div class="stack"><h2>Telling small from large</h2>
+<p>A pair of proximity sensors sits beside the centre conveyor, one above the other. A small box blocks only the lower one, a large box blocks both, and that decides the belt.</p></div>
 <div>
 <svg class="scene" id="cell" viewBox="0 0 760 390" role="img" aria-label="Front view of the sorting cell: a gantry over the conveyors, with sensors beside the centre one"></svg>
 <div class="row"><button type="button" id="small">Send a small box</button><button type="button" id="large">Send a large box</button></div>
@@ -473,6 +479,7 @@ const P=[['anubis','ANUBIS'],['navigation','Robot navigation in ROS 2'],['forkli
 let at=-1,homeY=0;
 const route=first=>{const h=location.hash.slice(1),i=P.findIndex(p=>p[0]===h);if(at<0&&i>=0)homeY=scrollY;
 document.documentElement.className='';$('home').hidden=i>=0;$('pbar').hidden=$('more').hidden=i<0;P.forEach((p,k)=>$('page-'+p[0]).hidden=k!==i);
+for(const v of document.querySelectorAll('video[data-auto]'))if(v.closest('article').hidden)v.pause();else if(!still.matches)v.play().catch(()=>{});
 if(i>=0){const n=P.length,a=P[(i+n-1)%n],b=P[(i+1)%n];$('more').firstElementChild.innerHTML=`<a href="#${a[0]}">Previous project<b>${a[1]}</b></a><a href="#${b[0]}">Next project<b>${b[1]}</b></a>`;
 scrollTo(0,0);if(first!==true)$('page-'+h).querySelector('h1').focus({preventScroll:true});if(h==='anubis')loadRobot()}
 else{const s=h&&$(h==='experience'?'leadership':h);if(s)s.scrollIntoView();else if(at>=0)scrollTo(0,h?0:homeY)}
