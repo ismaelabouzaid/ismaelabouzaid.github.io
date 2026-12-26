@@ -518,7 +518,9 @@ for(const l of live){const v=!!l[1]();if(l[2]!==v)l[0].classList.toggle('on',l[2
 $('lsend').setAttribute('aria-disabled',!room());for(const b of[$('lcv'),$('lup')])b.setAttribute('aria-disabled',q.mode!=='man');say()};
 const room=()=>!box.some(c=>c.s==='belt'&&c.x<57+GAP);
 let prev=0,go=0;const tick=n=>{const dt=Math.min(.05,Math.max(0,(n-prev)/1000));prev=n;for(let k=0;k<4;k++){scan();move(dt/4)}if(o.up||o.down)spin+=dt*9;show();go=requestAnimationFrame(tick)};
-new IntersectionObserver(e=>{const v=e[e.length-1].isIntersecting;if(v&&!go){prev=performance.now();go=requestAnimationFrame(tick)}else if(!v&&go){cancelAnimationFrame(go);go=0}}).observe($('page-elevator'));
+new IntersectionObserver(e=>{const v=e[e.length-1].isIntersecting;if(v&&!go){prev=performance.now();go=requestAnimationFrame(tick)}else if(!v&&go){cancelAnimationFrame(go);go=0}
+/* leaving the page resets the station, so the first carton always goes to the first floor */
+if(!v&&$('page-elevator').hidden){box.length=0;Object.assign(q,{y:0,mark:false,was:false,flash:0,rest:0});scan();show()}}).observe($('page-elevator'));
 const set=m=>{q.mode=m;q.cv=q.up=false;for(const b of $('lmode').children)b.setAttribute('aria-pressed',b.dataset.m===m);for(const i of['lcv','lup'])$(i).classList.remove('held')};
 $('lmode').addEventListener('click',e=>{const b=e.target.closest('button');if(b)set(b.dataset.m)});
 $('lsend').onclick=()=>{if(room())box.push({x:57,s:'belt',o:1,f:0})};
@@ -526,7 +528,7 @@ $('lestop').onclick=e=>{q.stop=!q.stop;e.currentTarget.textContent=q.stop?'Relea
 for(const[i,k]of[['lcv','cv'],['lup','up']]){const b=$(i),f=v=>{q[k]=v&&q.mode==='man';b.classList.toggle('held',q[k])};
 b.addEventListener('pointerdown',e=>{b.setPointerCapture(e.pointerId);f(true)});for(const n of['pointerup','pointercancel','blur'])b.addEventListener(n,()=>f(false));b.addEventListener('contextmenu',e=>e.preventDefault());
 b.addEventListener('keydown',e=>{if(e.key===' '||e.key==='Enter'){e.preventDefault();f(true)}});b.addEventListener('keyup',()=>f(false))}
-set(q.mode);box.push({x:57,s:'belt',o:1,f:0});scan();show();
+set(q.mode);scan();show();
 }
 
 /* ---- motor PID ---- */
